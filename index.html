@@ -1,0 +1,137 @@
+[26/09/05 12:26] AmirHasan Taghadomi: <!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شبکه هوشمند من</title>
+<style>
+body {
+  background: #101827;
+  color: white;
+  font-family: Tahoma;
+  text-align: center;
+  padding: 40px 15px;
+}
+.card {
+  background: #1e293b;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 400px;
+  border-radius: 15px;
+}
+</style>
+</head>
+<body>
+<h1>شبکه هوشمند من</h1>
+<p>به شبکه آفلاین خانگی خوش آمدید</p>
+<div class="card">
+<h2>وضعیت شبکه</h2>
+<p>سرور فعال است</p>
+<p>اتصال محلی برقرار است</p>
+</div>
+</body>
+</html>
+[26/09/05 12:40] AmirHasan Taghadomi: <!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شبکه هوشمند من</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#0b1120;
+ color:white;
+ font-family:Tahoma;
+ padding:25px;
+}
+header{
+ max-width:900px;
+ margin:30px auto;
+}
+h1{color:#38bdf8}
+.grid{
+ max-width:900px;
+ margin:auto;
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:15px;
+}
+.card{
+ background:#172238;
+ border:1px solid #293b56;
+ border-radius:15px;
+ padding:22px;
+}
+.card h2{font-size:18px}
+.card p{color:#b6c5d9}
+#clock{
+ font-size:27px;
+ color:#38bdf8;
+ direction:ltr;
+ text-align:right;
+}
+.status{color:#4ade80!important}
+footer{
+ text-align:center;
+ margin:35px;
+ color:#64748b;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>شبکه هوشمند من</h1>
+<p>مرکز مدیریت شبکه محلی</p>
+</header>
+
+<div class="grid">
+
+<div class="card">
+<h2>ساعت سیستم</h2>
+<div id="clock">--:--:--</div>
+<p id="date"></p>
+</div>
+
+<div class="card">
+<h2>وضعیت سرور</h2>
+<p class="status">● سرور فعال است</p>
+<p>شبکه محلی بدون اینترنت</p>
+</div>
+
+<a href="/files" style="text-decoration:none;color:white">
+<div class="card">
+<h2>📁 مرکز فایل‌ها</h2>
+<p>ارسال و دریافت فایل در شبکه محلی</p>
+<p style="color:#4ade80">● آماده استفاده</p>
+</div>
+</a>
+<a href="/chat" style="text-decoration:none;color:white">
+    <div class="card">
+        <h2>💬 پیام‌رسان داخلی</h2>
+        <p>گفت‌وگو بین دستگاه‌های متصل به شبکه</p>
+        <p style="color:#4ade80">● فعال است</p>
+    </div>
+</a>
+</div>
+
+<footer>
+شبکه اختصاصی خانگی
+</footer>
+
+<script>
+function updateClock(){
+ const now=new Date();
+ document.getElementById("clock").textContent=
+ now.toLocaleTimeString("fa-IR");
+ document.getElementById("date").textContent=
+ now.toLocaleDateString("fa-IR");
+}
+updateClock();
+setInterval(updateClock,1000);
+</script>
+
+</body>
+</html>
